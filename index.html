@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fdfdfb">
+  <meta name="description" content="Hikmet Simsir — graduate researcher at Bilkent University’s LiRA Lab. Research in robot learning, reinforcement learning, and generative policies.">
+  <meta property="og:title" content="Hikmet Simsir · Robot Learning">
+  <meta property="og:description" content="Learning, adapting, and planning with generative robot policies. Research and publications from Bilkent University.">
+  <meta property="og:type" content="website">
+  <title>Hikmet Simsir · Robot Learning</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Hikmet Simsir, home">hs<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="eyebrow">ROBOT LEARNING · BILKENT UNIVERSITY</p>
+        <h1 id="name">Hikmet Simsir<span>.</span></h1>
+        <p class="hero-deck">Learning to act.<br><em>Learning to adapt.</em></p>
+        <p class="intro">I study how robots can learn, adapt, and plan with generative policies. My work connects reinforcement learning, optimization, diffusion models, and constrained control.</p>
+        <div class="hero-links">
+          <a class="button primary" href="#research">Explore my research</a>
+          <a class="text-link" href="https://scholar.google.com/citations?user=MYQD8wcAAAAJ&amp;hl=en">Google Scholar</a>
+        </div>
+        <p class="availability">Seeking PhD opportunities in robot learning</p>
+      </div>
+      <figure class="research-figure">
+        <a class="hero-photo-link" href="https://sites.google.com/view/lp-ds/home" aria-label="See the LP-DS real-world experiments">
+          <span class="experiment-frame"><img src="assets/lpds-real-world.png" width="7680" height="2160" alt="Franka robot setup for the LP-DS spatial pick-and-place experiment." fetchpriority="high" decoding="async"></span>
+          <span class="experiment-frame mug-frame"><img src="assets/lpds-real-world.png" width="7680" height="2160" alt="Franka robot setup for the LP-DS mug-hanging experiment." decoding="async"></span>
+        </a>
+        <figcaption><span>From policy learning to physical robots.</span><a href="https://arxiv.org/abs/2606.01151">LP-DS · ICML 2026</a></figcaption>
+        <p class="figure-note">Pick-and-place and mug hanging with a Franka robot. Images from our LP-DS paper.</p>
+      </figure>
+    </section>
+
+    <section class="about section-grid" id="about" aria-labelledby="about-title">
+      <div class="section-label"><p class="eyebrow">ABOUT</p><h2 id="about-title">A little context.</h2></div>
+      <div class="section-content">
+        <p class="lead">I’m a graduate researcher at <a href="https://w3.cs.bilkent.edu.tr/">Bilkent University</a>, working with <a href="https://www.cs.bilkent.edu.tr/~ozgur/">Özgür S. Öğüz</a> in the <a href="https://lira-lab.github.io/">Learning for Intelligent Robotic Agents (LiRA) Lab</a>.</p>
+        <p>My research explores how expressive generative policies can be adapted to new objectives while preserving useful behaviors and respecting constraints. Recent projects span latent-space policy adaptation, safety-aware reinforcement learning, and persistent planning with diffusion models.</p>
+        <ul class="topics" aria-label="Research areas"><li>Robot learning</li><li>Reinforcement learning</li><li>Optimization</li><li>Generative policies</li><li>Constrained planning</li></ul>
+      </div>
+    </section>
+
+    <section class="research" id="research" aria-labelledby="research-title">
+      <div class="section-heading"><div><p class="eyebrow">SELECTED WORK</p><h2 id="research-title">Research & publications</h2></div><span class="section-aside">2026</span></div>
+
+      <article class="paper featured">
+        <button class="paper-visual" type="button" data-figure="assets/lpds-trajectories.png" data-caption="LP-DS: behavior diversity under different trust-region targets." aria-label="Enlarge LP-DS: behavior diversity under different trust-region targets.">
+          <img src="assets/lpds-trajectories.png" alt="Comparison of obstacle-avoidance trajectories from LP-DS with different trust-region targets and DSRL." loading="lazy" decoding="async">
+          <span>View figure</span>
+        </button>
+        <div class="paper-content">
+          <div class="paper-meta"><span class="venue">ICML 2026</span><span>Policy adaptation</span></div>
+          <h3><a href="https://arxiv.org/abs/2606.01151">Lagrangian Perturbation Diffusion Steering: Latent Reinforcement Learning for Generative Policies</a></h3>
+          <p class="authors"><strong>Hikmet Simsir</strong>, Özgür S. Öğüz</p>
+          <p class="paper-summary">Adapting frozen generative policies through compact latent perturbations, with a trust-region objective that balances performance and behavioral diversity.</p>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2606.01151">Paper</a><a href="https://github.com/HikmetSimsir/lpds">Code</a><a href="https://sites.google.com/view/lp-ds/home">Project</a></div>
+          <details class="citation"><summary>BibTeX</summary><pre>@misc{simsir2026lagrangian,
+  title={Lagrangian Perturbation Diffusion Steering: Latent Reinforcement Learning for Generative Policies},
+  author={Hikmet Simsir and Ozgur S. Oguz},
+  year={2026},
+  eprint={2606.01151},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2606.01151}
+}</pre><button class="copy-citation" type="button">Copy citation</button></details>
+        </div>
+      </article>
+
+      <article class="paper">
+        <button class="paper-visual" type="button" data-figure="assets/radpo-method.svg" data-caption="RADPO: reachability-aware diffusion policy optimization." aria-label="Enlarge RADPO: reachability-aware diffusion policy optimization.">
+          <img src="assets/radpo-method.svg" alt="Original RADPO method diagram showing reachability-aware diffusion policy optimization." loading="lazy" decoding="async">
+          <span>View figure</span>
+        </button>
+        <div class="paper-content">
+          <div class="paper-meta"><span class="venue preprint">Preprint · 2026</span><span>Safety-aware learning</span></div>
+          <h3><a href="https://arxiv.org/abs/2610.05969">Reachability-Aware Diffusion Policy Optimization</a></h3>
+          <p class="authors"><strong>Hikmet Simsir</strong>, Kutay Demiray, Özgür S. Öğüz</p>
+          <p class="paper-summary">Combining predictive reachability estimates and cost-budget feedback to learn diffusion policies that account for safety constraints.</p>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2610.05969">Paper</a><a href="https://arxiv.org/pdf/2610.05969">PDF</a></div>
+          <details class="citation"><summary>BibTeX</summary><pre>@misc{simsir2026reachability,
+  title={Reachability-Aware Diffusion Policy Optimization},
+  author={Hikmet Simsir and Kutay Demiray and Ozgur S. Oguz},
+  year={2026},
+  eprint={2610.05969},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG},
+  url={https://arxiv.org/abs/2610.05969}
+}</pre><button class="copy-citation" type="button">Copy citation</button></details>
+        </div>
+      </article>
+
+      <article class="paper">
+        <button class="paper-visual" type="button" data-figure="assets/p3-method.svg" data-caption="P3: persistent particle planning across denoising and control steps." aria-label="Enlarge P3: persistent particle planning across denoising and control steps.">
+          <img src="assets/p3-method.svg" alt="Original P3 method diagram showing persistent particles across denoising and control steps." loading="lazy" decoding="async">
+          <span>View figure</span>
+        </button>
+        <div class="paper-content">
+          <div class="paper-meta"><span class="venue preprint">Preprint · 2026</span><span>Constrained planning</span></div>
+          <h3><a href="https://arxiv.org/abs/2610.06002">P3: Persistent Particle Planning for Constrained Diffusion Control</a></h3>
+          <p class="authors"><strong>Hikmet Simsir</strong>, Mahyar Fardinfar, Özgür S. Öğüz</p>
+          <p class="paper-summary">Reusing and refining a population of candidate plans across control steps to maintain feasible, consistent behavior under changing constraints.</p>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2610.06002">Paper</a><a href="https://arxiv.org/pdf/2610.06002">PDF</a></div>
+          <details class="citation"><summary>BibTeX</summary><pre>@misc{simsir2026persistent,
+  title={P3: Persistent Particle Planning for Constrained Diffusion Control},
+  author={Hikmet Simsir and Mahyar Fardinfar and Ozgur S. Oguz},
+  year={2026},
+  eprint={2610.06002},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2610.06002}
+}</pre><button class="copy-citation" type="button">Copy citation</button></details>
+        </div>
+      </article>
+      <p class="research-note">Figures reproduced from the linked papers. Select a figure to view it at full size.</p>
+    </section>
+
+    <section class="section-grid background" id="background" aria-labelledby="background-title">
+      <div class="section-label"><p class="eyebrow">BACKGROUND</p><h2 id="background-title">Where I work.</h2></div>
+      <div class="section-content"><div class="background-row"><div><h3>Bilkent University</h3><p>M.Sc. researcher · Computer Engineering</p><p class="muted">LiRA Lab · Ankara, Türkiye</p></div><a class="text-link" href="https://lira-lab.github.io/">Visit the lab</a></div></div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title"><div><p class="eyebrow">GET IN TOUCH</p><h2 id="contact-title">Let’s talk research.</h2><p>I’m exploring PhD opportunities in robot learning,<br class="desktop-break"> reinforcement learning, and generative control.</p></div><div class="contact-actions"><a class="contact-email" href="mailto:hikmet.simsir@bilkent.edu.tr">hikmet.simsir@bilkent.edu.tr</a><button class="copy-email" type="button" data-email="hikmet.simsir@bilkent.edu.tr">Copy email</button><div class="profile-links"><a href="https://scholar.google.com/citations?user=MYQD8wcAAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/HikmetSimsir">GitHub</a><a href="https://orcid.org/0009-0002-3523-1215">ORCID</a></div></div></section>
+  </main>
+  <footer><span>© 2026 Hikmet Simsir</span><span>Curiosity, translated into action.</span><a href="#home">Back to top</a></footer>
+  <dialog class="figure-dialog" aria-labelledby="figure-dialog-caption">
+    <button class="close-figure" type="button" autofocus>Close figure</button>
+    <img class="figure-dialog-image" src="assets/lpds-trajectories.png" alt="">
+    <p id="figure-dialog-caption"></p>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+</body>
+</html>
